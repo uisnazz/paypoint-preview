@@ -852,6 +852,9 @@ h2 .lite{font-weight:300;letter-spacing:-.045em}
 .lt h3+p{margin-top:10px;line-height:1.45}
 p{text-wrap:pretty}
 .rail{position:relative}.snapt{position:absolute;left:0;width:1px;height:1px;pointer-events:none;scroll-snap-align:start;scroll-snap-stop:always}
+/*full-bleed hero on web*/
+body{overflow-x:clip}
+@media(min-width:861px){.hero,.lhero{width:auto;margin-inline:calc(50% - 50vw + 20px)}}
 @media(max-width:860px){html.snapon{scroll-snap-type:y proximity}}
 </style>
 </head>
