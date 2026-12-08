@@ -71,7 +71,7 @@ The illustrations are inline SVGs (`viewBox="0 0 160 140"`, 5px teal outlines, b
 - `img/*-cut.png`: merchant cut-outs (shown in greyscale with a white edge via CSS filters).
 - `img/*.jpg`: lifestyle photos from Pexels (free for commercial use; keep a record of the source pages if needed).
 - `img/logos/`: wordmark and icon PNGs.
-- The homepage loads **three.js r128** from cdnjs for the 3D card terminal in the "Tap. Print. Paid." card (`#term` canvas). If three.js fails to load, that card falls back gracefully.
+- The homepage loads **three.js r128** from cdnjs for the 3D card terminal in the "Tap. Print. Paid." card (`#term` canvas). If three.js or WebGL is unavailable, the card shows a short "3D preview needs WebGL" note instead; a static image fallback would be better for production.
 
 ## Placeholder content (replace before launch)
 
