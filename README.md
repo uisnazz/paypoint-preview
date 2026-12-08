@@ -35,9 +35,9 @@ Fonts (Google Fonts): **Funnel Display** 300–800 (headings, money figures), **
 
 Headings use mixed weights: heavy first part, light (`.lite`, weight 300) second part. The full stop after headlines is a drawn dot (`.dot` / `h2 i`), not a text character.
 
-## Theme (dark by default)
+## Theme (light by default)
 
-- `<html data-theme="dark|light">` is set by a tiny script at the top of `<head>`, reading `localStorage['pp-theme']`, default `dark`.
+- `<html data-theme="dark|light">` is set by a tiny script at the top of `<head>`, reading `localStorage['pp-theme']`, default `light`.
 - Colours use CSS `light-dark()` variables on `:root` (`--bg`, `--ink`, `--soft`, `--line`, `--panel`). `[data-theme=dark]` / `[data-theme=light]` set `color-scheme`, which flips them.
 - The sun/moon `.theme` button (main nav and sticky bar) toggles and saves the choice.
 - Hero panels and product colour blocks keep their brand colours in both themes. The statement band (`.say`) is always dark.
