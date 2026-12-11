@@ -869,6 +869,8 @@ h2 .lite{font-weight:300;letter-spacing:-.045em}
 .ft h3+p,.hsteps h3+p,.box h3+p,.pi h3+p{margin-top:8px;line-height:1.45}
 .lt h3+p{margin-top:10px;line-height:1.45}
 p{text-wrap:pretty}
+/*iOS Safari: force rounded clip on phone screens*/
+.screen,.mphone .scr{clip-path:inset(0 round 16.6% / 7.64%);-webkit-mask-image:-webkit-radial-gradient(white,black);isolation:isolate;transform:translateZ(0)}
 .rail{position:relative}.snapt{position:absolute;left:0;width:1px;height:1px;pointer-events:none;scroll-snap-align:start;scroll-snap-stop:always}
 /*full-bleed hero on web*/
 body{overflow-x:clip}
